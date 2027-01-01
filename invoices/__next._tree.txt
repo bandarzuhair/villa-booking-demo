@@ -1,0 +1,5 @@
+:HL["/villa-booking-demo/_next/static/chunks/1p6fpiqg7ca3u.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"invoices","h":96,"c":"$Q2"}]]
+0:{"b":"TNG-OTU2chcoDV-6avrRj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
